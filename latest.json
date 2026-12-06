@@ -1,8 +1,8 @@
 {
-  "version": "0.3.0",
-  "file": "Simon-Assistant-0.3.0-arm64.dmg",
-  "bytes": 348001682,
-  "sha256": "ba5974dfc9aa466215a935dd3834c4add25741611da10f7650acf7229dec4669",
+  "version": "0.3.1",
+  "file": "Simon-Assistant-0.3.1-arm64.dmg",
+  "bytes": 350363845,
+  "sha256": "308e27e6b4f8b6c5be7e2d2c44c765b2cd0d03c5ddf51b540bb0f2c30fc6f499",
   "minimumMacOS": "14.0",
-  "notes": "Simon Assistant 0.3.0 — local Apple Silicon assistant with Qwen 3, web search, Gmail/Calendar/Drive, AI online shopping, and macOS 14+ support."
+  "notes": "Simon Assistant 0.3.1 — enables built-in Google sign-in for Gmail, Calendar and Drive on any Mac."
 }
