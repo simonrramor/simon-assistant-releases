@@ -1,8 +1,8 @@
 {
-  "version": "0.3.2",
-  "file": "Simon-Assistant-0.3.2-arm64.dmg",
-  "bytes": 348182220,
-  "sha256": "21de1060af576a7fd3d4f9c0fd0a90e472f1f80ca8805c16ed59b7656a5d1048",
+  "version": "0.3.3",
+  "file": "Simon-Assistant-0.3.3-arm64.dmg",
+  "bytes": 349312375,
+  "sha256": "860ede484744d913cc21eb41c09ed4fb7ee5dcbf1ede1e13bcb48eaf6790f291",
   "minimumMacOS": "14.0",
-  "notes": "Simon Assistant 0.3.2 — understands its own Settings & Connections (1-click Open Connections for Gmail/Calendar/Drive/Shopping, never asks for passwords)."
+  "notes": "Simon Assistant 0.3.3 — First-run onboarding checklist & smart starter prompts, 1-click in-app auto-updates (Settings → General + sidebar pill), and proactive background price/stock & reminder alert banners."
 }
