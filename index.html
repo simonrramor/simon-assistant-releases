@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Simon Assistant is an assistant you can talk to that runs on your Mac. For Macs with Apple silicon.">
+<title>Download Simon Assistant</title>
+<style>
+/* Colours match apps/web/src/design-tokens.css. */
+:root {
+  color-scheme: light dark;
+  --page: light-dark(#fff, #111113);
+  --surface-subtle: light-dark(#f5f6f8, #252529);
+  --text: light-dark(#20232a, #ececee);
+  --text-soft: light-dark(#4a4a4f, #c8c8cd);
+  --muted: light-dark(#656971, #a0a0a8);
+  --line: light-dark(#e1e4e9, #26262a);
+  --accent: light-dark(#18181b, #f4f4f5);
+  --accent-hover: light-dark(#2d2d33, #dcdce0);
+  --on-accent: light-dark(#fff, #111113);
+  --danger: light-dark(#9a3333, #f2938c);
+  --danger-surface: light-dark(#fff8f7, #33201e);
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--text-soft); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+main { max-width: 42rem; margin: 0 auto; padding: max(9vh, 48px) 24px 72px; }
+h1 { margin: 0 0 8px; color: var(--text); font-size: 2.1rem; font-weight: 600; line-height: 1.2; letter-spacing: -.015em; }
+h2 { margin: 48px 0 12px; color: var(--text); font-size: 1.15rem; font-weight: 600; }
+p { margin: 0 0 16px; }
+.lead { font-size: 1.15rem; }
+.download { display: inline-block; margin-top: 12px; padding: 13px 26px; border-radius: 12px; background: var(--accent); color: var(--on-accent); font-weight: 600; text-decoration: none; }
+.download:hover { background: var(--accent-hover); }
+a { color: var(--text); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.meta { margin-top: 12px; color: var(--muted); font-size: .9rem; }
+.notice { margin: 0 0 24px; padding: 12px 16px; border-radius: 10px; background: var(--danger-surface); color: var(--danger); }
+ul, ol { margin: 0 0 16px; padding-left: 1.3em; }
+li { margin-bottom: 6px; }
+li strong { color: var(--text); font-weight: 600; }
+.table { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+th, td { padding: 11px 16px 11px 0; border-top: 1px solid var(--line); text-align: left; vertical-align: top; }
+thead th { border-top: 0; color: var(--muted); font-size: .85rem; font-weight: 500; }
+tbody th { color: var(--text); font-weight: 600; white-space: nowrap; }
+td:nth-child(n+3), thead th:nth-child(n+3) { white-space: nowrap; font-variant-numeric: tabular-nums; }
+code { display: block; padding: 12px 14px; border-radius: 10px; background: var(--surface-subtle); color: var(--text); font: .85rem/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; overflow-wrap: anywhere; }
+footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+</style>
+<main>
+  <h1>Simon Assistant</h1>
+  <p class="lead">An assistant you can talk to that runs on your Mac. Your questions, voice and files are processed on the Mac and are not uploaded.</p>
+  <a class="download" href="https://github.com/simonrramor/simon-assistant-releases/releases/latest/download/Simon-Assistant-0.3.0-arm64.dmg" download>Download for Mac</a>
+  <p class="meta">Version 0.3.0 · 348 MB · Apple silicon only · macOS 14 or later</p>
+
+  <h2>What you need</h2>
+  <ul>
+    <li><strong>A Mac with Apple silicon</strong> (M1 or later). It does not run on Intel Macs, Windows or Linux.</li>
+    <li><strong>macOS 14 or later.</strong></li>
+    <li><strong>8 GB of memory</strong> for the smallest setup. Larger setups need more; see the table below.</li>
+    <li><strong>4.8 GB of free disk space</strong> for the smallest setup.</li>
+    <li><strong>An internet connection for the first launch</strong>, to download the models. After that, chat works without one.</li>
+  </ul>
+
+  <h2>Install</h2>
+  <ol>
+    <li>Open the downloaded file and drag Simon Assistant into the Applications folder.</li>
+    <li>Open Simon Assistant from Applications.</li>
+    <li>The first launch checks your Mac, lets you choose a setup and downloads its models. You can start chatting as soon as the first two are ready.</li>
+  </ol>
+
+  <h2>Setups</h2>
+  <p>The app itself is small. The models it runs are downloaded on first launch, and you choose how much to install. More can be added or removed later in Settings.</p>
+  <div class="table">
+    <table>
+      <thead><tr><th scope="col">Setup</th><th scope="col">What it does</th><th scope="col">Download</th><th scope="col">Runs well with</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Essential</th><td>Talk and chat with the fast model.</td><td>2.6 GB</td><td>8 GB</td></tr>
+        <tr><th scope="row">Recommended</th><td>Adds the larger chat model and image reading.</td><td>11.1 GB</td><td>16 GB</td></tr>
+        <tr><th scope="row">Everything</th><td>Adds image generation and the Code agent.</td><td>34.2 GB</td><td>48 GB</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Privacy</h2>
+  <ul>
+    <li><strong>No account.</strong> There is nothing to sign up for and no subscription.</li>
+    <li><strong>Processed on your Mac.</strong> Chats, recordings and files stay in your own Library folder.</li>
+    <li><strong>What does use the internet:</strong> downloading models, checking this site for a newer version (you can turn that off), and anything you explicitly ask for, such as a web search or reading a web page.</li>
+  </ul>
+
+  <h2>Check the download</h2>
+  <p>The installer is signed and notarized by Apple. To check the file yourself, run this in Terminal and compare the result with the line below it.</p>
+  <p><code>shasum -a 256 ~/Downloads/Simon-Assistant-0.3.0-arm64.dmg</code></p>
+  <p><code>ba5974dfc9aa466215a935dd3834c4add25741611da10f7650acf7229dec4669</code></p>
+
+  <footer>
+    <p>Simon Assistant includes open-source software, among them Ollama, whisper.cpp, FFmpeg, Python and Electron. <a href="THIRD-PARTY.txt">Components, licences and source</a>.</p>
+  </footer>
+</main>
+</html>
