@@ -1,0 +1,18 @@
+{
+  "client_id": "https://simonrramor.github.io/simon-assistant-releases/oauth/client.json",
+  "client_name": "Simon Assistant",
+  "client_uri": "https://simonrramor.github.io/simon-assistant-releases/",
+  "application_type": "native",
+  "redirect_uris": [
+    "http://127.0.0.1:5184/oauth/morse/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "payments:request offline_access"
+}
