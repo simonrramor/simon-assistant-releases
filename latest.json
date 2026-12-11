@@ -1,8 +1,8 @@
 {
-  "version": "0.3.3",
-  "file": "Simon-Assistant-0.3.3-arm64.dmg",
-  "bytes": 349312375,
-  "sha256": "860ede484744d913cc21eb41c09ed4fb7ee5dcbf1ede1e13bcb48eaf6790f291",
+  "version": "0.3.5",
+  "file": "Simon-Assistant-0.3.5-arm64.dmg",
+  "bytes": 347408164,
+  "sha256": "d1cc03c8bbecb51b3f9e088deb2dddcb4607aabbd2d6a3dd1e60786ced953d3a",
   "minimumMacOS": "14.0",
-  "notes": "Simon Assistant 0.3.3 — First-run onboarding checklist & smart starter prompts, 1-click in-app auto-updates (Settings → General + sidebar pill), and proactive background price/stock & reminder alert banners."
+  "notes": "Simon Assistant 0.3.5 — Qwen 4 35B MoE Deep mode, @shopper & specialist sub-agents with auto-routing, Quick Ask HUD, centered two-pane Settings modal, multi-outlet news & improved Daily Briefings, email digest, local wiki drawer, and Morse wallet support."
 }

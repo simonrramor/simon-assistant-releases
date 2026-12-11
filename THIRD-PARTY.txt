@@ -2,6 +2,6 @@ Bundled public runtimes, no owner data or model weights.
 Python 3.12.14: https://github.com/astral-sh/python-build-standalone/releases/tag/20260901 (PSF and component licenses in python/lib/python3.12/LICENSE.txt and component notices).
 Ollama: https://github.com/ollama/ollama (MIT; official macOS arm64 release).
 Whisper.cpp revision d1be6fde11ac6e0407606b4e42fe72d34add8037: https://github.com/ggml-org/whisper.cpp (MIT).
-FFmpeg 7.1.1 & FFprobe 7.1.1: https://ffmpeg.org/releases/ffmpeg-7.1.1.tar.xz (LGPL-2.1-or-later; static macOS arm64 build configured without --enable-gpl or --enable-nonfree).
+FFmpeg 7.1.1 & FFprobe: https://ffmpeg.org/download.html (LGPL-2.1-or-later; configured without --enable-gpl or --enable-nonfree).
 Python dependencies: requirements-speech.lock.txt.
 Electron: https://github.com/electron/electron (MIT, Chromium BSD and third-party terms).
